@@ -1,0 +1,4 @@
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/main/scala/maternity/pairing/PairingService.scala:23:20: The outer reference in this type test cannot be checked at run time.
+[error]   final case class Pairing(
+[error]                    ^
+[error] one error found

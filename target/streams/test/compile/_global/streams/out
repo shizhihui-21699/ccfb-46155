@@ -1,0 +1,24 @@
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:51:20: recursive value legacy needs type
+[error]       val legacy = legacy.LegacyPairingCode.generatePairingCode(rand)
+[error]                    ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:55:16: not found: value legacyCode
+[error]         s"漏检: $legacyCode"
+[error]                ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:63:20: recursive value legacy needs type
+[error]       val legacy = legacy.LegacyPairingCode.generateStaffAuthCode(rand)
+[error]                    ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:67:16: not found: value legacyCode
+[error]         s"漏检: $legacyCode"
+[error]                ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:88:18: recursive value legacy needs type
+[error]     val legacy = legacy.LegacyPairingCode.generatePairingCode(new Random(7))
+[error]                  ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:89:18: not found: value legacyCode
+[error] Error occurred in an application involving default arguments.
+[error]     assertEquals(legacyCode.length, 16)
+[error]                  ^
+[error] /Users/shizhihui/ccfb/runs/46155/workspace/src/test/scala/maternity/pairing/PairingSpec.scala:90:5: not found: value legacyCode
+[error] Error occurred in an application involving default arguments.
+[error]     legacyCode.grouped(2).foreach { pair =>
+[error]     ^
+[error] 7 errors found

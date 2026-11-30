@@ -1,0 +1,9 @@
+[debug] Running TaskDef(maternity.pairing.WeakCodeDetectorSpec, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(maternity.pairing.PairingServiceSpec, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(maternity.pairing.PairingCodeSpec, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Summary for munit not available.
+[info] Passed: Total 16, Failed 0, Errors 0, Passed 16
+[debug] Passed tests:
+[debug] 	maternity.pairing.PairingCodeSpec
+[debug] 	maternity.pairing.WeakCodeDetectorSpec
+[debug] 	maternity.pairing.PairingServiceSpec
